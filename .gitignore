@@ -1,0 +1,72 @@
+# ====================
+# Node.js
+# ====================
+
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*.local
+
+# ====================
+# Build & Cache
+# ====================
+dist/
+build/
+.cache/
+.next/
+.nuxt/
+out/
+coverage/
+*.tsbuildinfo
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ====================
+# IDE / Editor
+# ====================
+.vscode/
+.idea/
+*.swp
+*~
+
+# ====================
+# OS Specific
+# ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ====================
+# Others
+# ====================
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Optional Parcel cache
+.parcel-cache
+
+# Optional TypeScript build cache
+tsconfig.tsbuildinfo
+
+# Optional VSCode test configs
+*.code-workspace
